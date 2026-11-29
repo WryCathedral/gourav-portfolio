@@ -1,0 +1,53 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# local env files
+.env*.local
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# Private raw resumes, source assets & build helper scripts (kept locally, hidden from public repo)
+/data/
+/neko_run_assets/
+/scripts/
+/public/profile.png
+/public/mascot.jpg
+/public/mascot.png
+/public/mascot_ref.jpg
+/CV.md
+/CV.html
+/public/neko_run/undefined
+/public/neko_run/*_row*.png
+/public/neko_run/bg_hills.png
+/public/neko_run/bg_seamless.png
+/public/neko_run/collectible_coin.png
+/public/neko_run/environment_bg.png
+/public/neko_run/ground_tile.png
+/src/components/Experience.tsx
+/src/components/PipelineVisualizer.tsx
