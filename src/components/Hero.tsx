@@ -119,7 +119,7 @@ export default function Hero() {
                 {/* Profile Frame */}
                 <div className="relative aspect-square rounded-xl overflow-hidden border-2 border-forest-900 bg-sage-200">
                   <img
-                    src="./profile_vibe.jpg"
+                    src="./profile_vibe.jpg?v=2"
                     alt="Pattaswamy Gourav Pragvamsa Profile Portrait"
                     className="w-full h-full object-cover"
                   />
