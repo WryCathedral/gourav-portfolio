@@ -125,10 +125,83 @@
         margin: 0;
         padding: 0;
       }
+      .no-print {
+        display: none !important;
+      }
+    }
+    .toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: #F2F4F0;
+      border-bottom: 2px solid #1A2421;
+      padding: 10px 16px;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .toolbar-title {
+      font-size: 12px;
+      font-weight: 800;
+      color: #1A2421;
+    }
+    .toolbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .btn-download {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #B45309;
+      color: #fff;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 7px 14px;
+      border-radius: 8px;
+      border: 2px solid #1A2421;
+      box-shadow: 2px 2px 0 #1A2421;
+      cursor: pointer;
+    }
+    .btn-download:hover {
+      background: #D97706;
+    }
+    .btn-print {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #fff;
+      color: #1A2421;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 7px 12px;
+      border-radius: 8px;
+      border: 2px solid #1A2421;
+      box-shadow: 2px 2px 0 #1A2421;
+      cursor: pointer;
+    }
+    .btn-print:hover {
+      background: #E2E6DF;
     }
   </style>
 </head>
 <body>
+  <div class="toolbar no-print">
+    <span class="toolbar-title">📄 1-Page CV — Pattaswamy Gourav Pragvamsa</span>
+    <div class="toolbar-actions">
+      <a href="./Gourav_Pragvamsa_CV.pdf" download="Pattaswamy_Gourav_Pragvamsa_CV.pdf" class="btn-download">
+        ⬇ Download CV (PDF)
+      </a>
+      <button type="button" onclick="window.print()" class="btn-print">
+        🖨 Print
+      </button>
+    </div>
+  </div>
   <div class="container">
     <header>
       <h1>Pattaswamy Gourav Pragvamsa</h1>
