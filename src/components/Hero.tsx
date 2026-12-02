@@ -168,24 +168,8 @@ export default function Hero() {
                   </a>
                 </div>
 
-                <div className="mt-3 pt-3 border-t border-forest-900/15 flex items-center justify-between gap-2">
+                <div className="mt-3 pt-3 border-t border-forest-900/15 flex justify-center">
                   <NekoCompanion sectionKey="hero" variant="track" caption="Neko says hi! 🐾" />
-                  <button
-                    type="button"
-                    data-paw-control="true"
-                    onClick={() => window.dispatchEvent(new CustomEvent('activate-cat-paws'))}
-                    className="w-11 h-11 rounded-full bg-sage-200 hover:bg-amber-100 border-2 border-forest-900 shadow-coder hover:scale-105 active:translate-y-0.5 transition-all flex items-center justify-center flex-shrink-0"
-                    title="Click for Interactive Cat Paws!"
-                    aria-label="Click for Interactive Cat Paws"
-                  >
-                    <svg width="24" height="24" viewBox="0 0 100 100" className="fill-forest-900">
-                      <ellipse cx="22" cy="40" rx="9" ry="12.5" transform="rotate(-22 22 40)" />
-                      <ellipse cx="40" cy="24" rx="9.2" ry="13.2" transform="rotate(-7 40 24)" />
-                      <ellipse cx="60" cy="24" rx="9.2" ry="13.2" transform="rotate(7 60 24)" />
-                      <ellipse cx="78" cy="40" rx="9" ry="12.5" transform="rotate(22 78 40)" />
-                      <path d="M50 42 C34 42, 23 56, 27 72 C30 81, 39 81, 45 77 C48 75, 52 75, 55 77 C61 81, 70 81, 73 72 C77 56, 66 42, 50 42 Z" />
-                    </svg>
-                  </button>
                 </div>
 
               </div>

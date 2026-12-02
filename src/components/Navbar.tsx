@@ -78,16 +78,6 @@ export default function Navbar() {
           >
             <Instagram className="w-4 h-4 text-rose-600" />
           </a>
-          <button
-            type="button"
-            data-paw-control="true"
-            onClick={() => window.dispatchEvent(new CustomEvent('activate-cat-paws'))}
-            className="p-2 text-forest-900 bg-white border-2 border-forest-900 rounded-xl hover:bg-amber-100 shadow-coder hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-none transition-all text-sm leading-none flex items-center justify-center"
-            title="Cat Paw Stamps 🐾"
-            aria-label="Activate Cat Paw Stamps"
-          >
-            🐾
-          </button>
           <a
             href="./CV.html"
             target="_blank"
@@ -101,16 +91,6 @@ export default function Navbar() {
 
         {/* Mobile menu button */}
         <div className="xl:hidden flex items-center gap-2">
-          <button
-            type="button"
-            data-paw-control="true"
-            onClick={() => window.dispatchEvent(new CustomEvent('activate-cat-paws'))}
-            className="p-1.5 text-forest-900 bg-white border-2 border-forest-900 rounded-lg shadow-coder text-sm leading-none"
-            title="Cat Paw Stamps 🐾"
-            aria-label="Activate Cat Paw Stamps"
-          >
-            🐾
-          </button>
           <a
             href="./CV.html"
             target="_blank"

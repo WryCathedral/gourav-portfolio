@@ -3,7 +3,7 @@ import './globals.css';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import MascotChat from '@/components/MascotChat';
-import CatPawEasterEgg from '@/components/CatPawEasterEgg';
+import CatDesktopCompanion from '@/components/CatDesktopCompanion';
 
 export const metadata: Metadata = {
   title: 'Pattaswamy Gourav Pragvamsa | Software Engineer & PwC Associate',
@@ -24,7 +24,7 @@ export default function RootLayout({
         <main>{children}</main>
         <Footer />
         <MascotChat />
-        <CatPawEasterEgg />
+        <CatDesktopCompanion />
       </body>
     </html>
   );
