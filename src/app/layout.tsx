@@ -3,6 +3,7 @@ import './globals.css';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import MascotChat from '@/components/MascotChat';
+import CatPawEasterEgg from '@/components/CatPawEasterEgg';
 
 export const metadata: Metadata = {
   title: 'Pattaswamy Gourav Pragvamsa | Software Engineer & PwC Associate',
@@ -18,11 +19,12 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className="scroll-smooth">
-      <body className="min-h-screen bg-sage-200 text-forest-900 antialiased selection:bg-sienna-600 selection:text-white">
+      <body className="relative min-h-screen bg-sage-200 text-forest-900 antialiased selection:bg-sienna-600 selection:text-white">
         <Navbar />
         <main>{children}</main>
         <Footer />
         <MascotChat />
+        <CatPawEasterEgg />
       </body>
     </html>
   );
